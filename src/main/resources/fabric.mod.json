@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "earthworm",
+  "version": "${version}",
+  "name": "Earthworm",
+  "description": "Adds earthworms to Minecraft with burrowing behavior and craftable tools",
+  "authors": ["Orca"],
+  "contact": {
+    "discord": "https://discord.gg/ysVxjmAs"
+  },
+  "license": "MIT",
+  "icon": "assets/earthworm/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.earthworm.EarthwormMod"],
+    "client": ["com.earthworm.EarthwormModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

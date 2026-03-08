@@ -1,0 +1,19 @@
+# Build output
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+run/
+logs/
+
+# Gradle
+gradle/wrapper/gradle-wrapper.jar
